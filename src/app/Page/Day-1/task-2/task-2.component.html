@@ -1,0 +1,10 @@
+<button (click)="getSelected()">Get Selected Rows</button>
+
+<ag-grid-angular
+  style="width: 600px; height: 300px;"
+  class="ag-theme-alpine"
+  [rowData]="rowData"
+  [columnDefs]="columnDefs"
+  (gridReady)="onGridReady($event)"
+  rowSelection="multiple">
+</ag-grid-angular>

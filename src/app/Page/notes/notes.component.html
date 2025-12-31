@@ -1,0 +1,19 @@
+<div class="container my-5">
+
+  <h3 class="fw-bold mb-4">
+    Day {{ dayData.day }} Notes – {{ dayData.title }}
+  </h3>
+
+  <div class="card mb-3 shadow-sm"
+       *ngFor="let note of dayData.notes">
+
+    <div class="card-body">
+      <h5 class="fw-bold">{{ note.title }}</h5>
+      <p class="mb-0 text-muted">
+        {{ note.content }}
+      </p>
+    </div>
+
+  </div>
+
+</div>

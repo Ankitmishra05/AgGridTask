@@ -1,0 +1,51 @@
+.timeline {
+  border-left: 3px solid #dee2e6;
+  padding-left: 30px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.timeline-day {
+  position: absolute;
+  left: -60px;
+  top: 0;
+  background: #212529;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.timeline-content {
+  background: #fff;
+  padding: 20px 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.task-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px dashed #dee2e6;
+}
+
+.task-row:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 768px) {
+  .timeline {
+    padding-left: 20px;
+  }
+
+  .timeline-day {
+    left: -45px;
+    font-size: 0.75rem;
+  }
+}

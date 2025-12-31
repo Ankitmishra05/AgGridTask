@@ -1,0 +1,15 @@
+<label>Page Size: </label>
+<select (change)="onPageSizeChanged($any($event.target).value)">
+  <option *ngFor="let size of pageSizes" [value]="size">{{size}}</option>
+</select>
+
+<ag-grid-angular
+  class="ag-theme-alpine"
+  style="width: 100%; height: 400px"
+  [rowData]="rowData"
+  [columnDefs]="columnDefs"
+  [defaultColDef]="defaultColDef"
+  [pagination]="true"
+  [paginationPageSize]="10"
+  (gridReady)="onGridReady($event)">
+</ag-grid-angular>

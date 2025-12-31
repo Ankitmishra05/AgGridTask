@@ -1,0 +1,98 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 sticky-top">
+  <a class="navbar-brand fw-bold text-white">MyApp</a>
+
+  <button class="navbar-toggler" type="button"
+          (click)="isMenuOpen = !isMenuOpen">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" [class.show]="isMenuOpen">
+    <ul class="navbar-nav gap-lg-3">
+
+      <li class="nav-item">
+        <a class="nav-link text-light active" routerLink="">
+          Home
+        </a>
+      </li>
+
+      <li class="nav-item" ngbDropdown>
+        <a class="nav-link dropdown-toggle text-light"
+           ngbDropdownToggle>
+          Day-1
+        </a>
+
+        <ul ngbDropdownMenu class="dropdown-menu-end">
+          <li><a ngbDropdownItem routerLink="task-1">Task-1</a></li>
+          <li><a ngbDropdownItem routerLink="task-2">Task-2</a></li>
+        </ul>
+      </li>
+      <li class="nav-item" ngbDropdown>
+        <a class="nav-link dropdown-toggle text-light"
+           ngbDropdownToggle>
+          Day-2
+        </a>
+
+        <ul ngbDropdownMenu class="dropdown-menu-end">
+          <li><a ngbDropdownItem routerLink="day2-1">Task-1</a></li>
+          <li><a ngbDropdownItem routerLink="day2-2">Task-2</a></li>
+        </ul>
+      </li>
+      <li class="nav-item" ngbDropdown>
+        <a class="nav-link dropdown-toggle text-light"
+           ngbDropdownToggle>
+          Day-3
+        </a>
+
+        <ul ngbDropdownMenu class="dropdown-menu-end">
+          <li><a ngbDropdownItem routerLink="day3-1">Task-1</a></li>
+          <li><a ngbDropdownItem routerLink="day3-2">Task-2</a></li>
+        </ul>
+      </li>
+      <li class="nav-item" ngbDropdown>
+        <a class="nav-link dropdown-toggle text-light"
+           ngbDropdownToggle>
+          Day-4
+        </a>
+
+        <ul ngbDropdownMenu class="dropdown-menu-end">
+          <li><a ngbDropdownItem routerLink="day4-1">Task-1</a></li>
+          <li><a ngbDropdownItem routerLink="day4-2">Task-2</a></li>
+        </ul>
+      </li>
+      <li class="nav-item" ngbDropdown>
+        <a class="nav-link dropdown-toggle text-light"
+           ngbDropdownToggle>
+          Day-5
+        </a>
+
+        <ul ngbDropdownMenu class="dropdown-menu-end">
+          <li><a ngbDropdownItem routerLink="day5-1">Task-1</a></li>
+          <li><a ngbDropdownItem routerLink="day5-2">Task-2</a></li>
+        </ul>
+      </li>
+      <li class="nav-item" ngbDropdown>
+        <a class="nav-link dropdown-toggle text-light"
+           ngbDropdownToggle>
+          Day-6
+        </a>
+
+        <ul ngbDropdownMenu class="dropdown-menu-end">
+          <li><a ngbDropdownItem routerLink="day6-1">Task-1</a></li>
+          <li><a ngbDropdownItem routerLink="day6-2">Task-2</a></li>
+        </ul>
+      </li>
+      <li class="nav-item" ngbDropdown>
+        <a class="nav-link dropdown-toggle text-light"
+           ngbDropdownToggle>
+          Day-7
+        </a>
+
+        <ul ngbDropdownMenu class="dropdown-menu-end">
+          <li><a ngbDropdownItem routerLink="day7-1">Task-1</a></li>
+          <li><a ngbDropdownItem routerLink="day7-2">Task-2</a></li>
+        </ul>
+      </li>
+
+    </ul>
+  </div>
+</nav>

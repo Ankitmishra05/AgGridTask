@@ -1,0 +1,12 @@
+<button (click)="filterByNameAnkit()">Filter Name: Ankit</button>
+<button (click)="filterByNameAndAge()">Filter Name: Amit & Age > 20</button>
+<button (click)="clearFilters()">Clear Filters</button>
+
+<ag-grid-angular
+  class="ag-theme-alpine"
+  style="width: 100%; height: 400px"
+  [rowData]="rowData"
+  [columnDefs]="columnDefs"
+  [defaultColDef]="defaultColDef"
+  (gridReady)="onGridReady($event)">
+</ag-grid-angular>
